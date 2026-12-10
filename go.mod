@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/spf13/cobra v1.10.2
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
